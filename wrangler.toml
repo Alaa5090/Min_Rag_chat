@@ -1,0 +1,11 @@
+name = "mini-rag-chat"
+main = "src/index.js"
+compatibility_date = "2024-04-01"
+
+[[d1_databases]]
+binding = "DB" # This binding name is used in src/index.js
+database_name = "mini-rag-db"
+database_id = "PASTE_YOUR_D1_DATABASE_ID_HERE" # Replace after creating the database via 'wrangler d1 create'
+
+[ai]
+binding = "AI"

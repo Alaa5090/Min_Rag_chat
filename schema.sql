@@ -1,0 +1,6 @@
+DROP TABLE IF EXISTS documents;
+CREATE TABLE documents (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    content TEXT NOT NULL,
+    embedding TEXT NOT NULL
+);

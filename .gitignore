@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Cloudflare Wrangler
+.wrangler/
+dist/
+.dev.vars
+
+# Local environment
+.env
+.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
