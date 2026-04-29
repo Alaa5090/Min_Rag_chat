@@ -13,17 +13,8 @@ I’m excited to share my latest project: **Mini RAG Chat**—a lightweight, hig
 The project follows a modern **Serverless Edge Architecture**. Instead of a traditional monolithic server, every request is handled at the network edge, ensuring sub-second latency and high availability.
 
 ### High-Level Flow
-```mermaid
-graph TD
-    User((User)) -->|Question| Frontend[React UI]
-    Frontend -->|API Request| Worker[Cloudflare Worker / Hono]
-    Worker -->|Generate Embedding| AI_Embed[@cf/baai/bge-small-en]
-    Worker -->|Query| D1[(Cloudflare D1 SQL)]
-    Worker -->|Rank Results| Similarity[Cosine Similarity Logic]
-    Worker -->|Context + Prompt| AI_LLM[@cf/meta/llama-3-8b]
-    AI_LLM -->|Answer| Worker
-    Worker -->|JSON Response| Frontend
-```
+![High-Level Flow](./media/high_leve_flow.png)
+
 
 ---
 
